@@ -4,7 +4,6 @@ import java.util.Scanner;
 public class Test {
     
     public static void main(String[] args) {
-        System.out.println("Hi");
         wordCount wordcount = new wordCount();
         String line;
         String[] words;
