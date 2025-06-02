@@ -4,5 +4,6 @@ public class Node {
     Node(Word data) {
         this.data = data;
         this.next = null;
+        
     }
 }
